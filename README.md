@@ -202,6 +202,13 @@ http://127.0.0.1:8000
 ```
 
 ---
+## 🎥 Project Demonstration Video
+
+Watch the complete working demonstration of Aarohan AI:
+
+**[▶ Watch Aarohan AI Demo Video](https://drive.google.com/file/d/12cjv1vnH6So0U2BVAt-3QSfbBGDGUPIf/view?usp=drive_link)**
+
+The video demonstrates the application's dashboard, student profile, career discovery, skill assessment, personalized career roadmap, analytics, and navigation.
 
 ## 📸 Application Screenshots
 
@@ -237,6 +244,17 @@ Screenshots of the following modules can be added here:
 - Internship and job opportunity recommendations.
 
 ---
+
+## 🤖 AI Tools Used & Their Contribution
+
+The following AI-assisted tools supported the development of Aarohan AI:
+
+| AI Tool | Contribution |
+|---|---|
+| ChatGPT | Assisted with project planning, problem-solving, debugging guidance, and documentation. |
+| Google Antigravity | Assisted with development workflows, code generation, and UI implementation. |
+
+These tools supported the development process, while project integration, testing, and implementation were carried out as part of the project development.
 
 ## 📌 Project Status
 
